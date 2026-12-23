@@ -1,0 +1,11 @@
+Metric,Value
+Original Records,525.0
+Exact Duplicates Removed,25.0
+Duplicate Order IDs,0.0
+Records After Deduplication,500.0
+Valid Records,483.0
+Quarantined Records,17.0
+Invalid Dates,10.0
+Missing Unit Prices,8.0
+Category Labels with Extra Spaces,8.0
+Total Sales Revenue,699180.0

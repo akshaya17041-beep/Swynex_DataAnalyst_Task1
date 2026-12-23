@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"525 original, 483 valid, 17 quarantined","525 original, 483 valid, 17 quarantined",PASS,Python execution output
+T02,Missing or empty input,Empty input should be detected,Empty input detected successfully,PASS,Python execution output showing EmptyDataError handled
+T03,Missing Unit Price Detection,Missing unit_price should be detected,Missing unit price detected successfully,PASS,Python execution output showing missing unit price detected
